@@ -1,67 +1,40 @@
 🏏 IPL Website
 
-📌 Project Description
+A simple multi-page website about the Indian Premier League (IPL), developed using HTML in Notepad.
 
-IPL Website is a frontend web development project designed to provide information about the Indian Premier League (IPL). It includes separate pages for IPL information, match schedules, players, and teams.
+📄 Pages
 
-🚀 Technologies Used
+File Name| Description
+"index.html"| Home Page
+"teams.html"| IPL Teams
+"players.html"| Players Information
+"schedule.html"| Match Schedule
+"about.html"| About the Website
 
-- HTML5
-- CSS3
-- JavaScript
+🛠️ Technologies Used
 
-✨ Features
+- HTML – To create the structure of the website.
+- Notepad – Used as the code editor.
 
-- Home page
-- About IPL page
-- Match schedule page
-- Players information page
-- IPL teams page
-- Easy navigation between pages
-- User-friendly interface
+▶️ How to Run the Project
 
-📂 Project Structure
+1. Download or copy the "iplwebsite" folder.
+2. Open the folder in File Explorer.
+3. Locate the "index.html" file.
+4. Double-click "index.html".
+5. The website will open in your default web browser.
 
-IPL-Website/
-│
-├── index.html
-├── about.html
-├── schedule.html
-├── players.html
-├── teams.html
-└── README.md
+🚀 Future Improvements
 
-⚙️ Installation and Setup
+- Make the website mobile-friendly.
+- Add an IPL points table.
+- Add search functionality for teams and players.
+- Publish the website online.
 
-1. Download or clone the GitHub repository.
-2. Open the project folder in VS Code.
-3. Open the project folder.
-4. Make sure all HTML files are available.
+📝 Note
 
-▶️ How to Run the Application
-
-1. Open the project folder.
-2. Open "index.html" in your browser.
-3. The IPL website will open.
-
-Using VS Code:
-
-1. Install the Live Server extension.
-2. Right-click "index.html".
-3. Select Open with Live Server.
-4. View the website in your browser.
-
-🔮 Future Enhancements
-
-- Add live IPL scores.
-- Add player statistics.
-- Add team rankings.
-- Add an updated match points table.
+This is a learning project created for educational purposes. It is not affiliated with the official IPL or BCCI.
 
 👩‍💻 Developer
 
-Developed using HTML, CSS, and JavaScript as a frontend web development project.
-
-📄 License
-
-This project is created for educational purposes.
+Developed using HTML and Notepad.
